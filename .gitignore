@@ -1,0 +1,14 @@
+# 编译产物
+exe/
+*.exe
+*.out
+
+# VS Code 配置
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 其他二进制文件（不在 exe/ 目录下的）
+fork_Server
